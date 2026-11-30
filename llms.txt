@@ -5,14 +5,18 @@ NeonX Studio is an independent creative studio at the intersection of games and 
 - Home: https://neonx.top/
 - About: https://neonx.top/about.html
 - Projects: https://neonx.top/projects.html
+- Sakura · 樱: https://neonx.top/sakura.html
 - Light: https://neonx.top/light.html
 - Journal: https://neonx.top/journal.html
 - Contact: https://neonx.top/contact.html
 - Public email: neon_x_studio@163.com
 - GitHub organization: https://github.com/NeonX-Studio
 
-## Public project
+## Public projects
 
+- **Sakura · 樱** (v4.0.0 Official Release) is a free, open-source Windows x64 dual-zone hybrid rhythm game ("Left hand rhythm, right hand melody"): left-hand A/S/D/F + Space lanes carry percussion while right-hand 2D mouse clicks, sliders, and cross-zone Synergy notes trace the melody.
+- Engineered in C++20 and SDL3 with a TypeScript/Hono real-time WebSocket online stack, 48kHz stereo physical-modeling percussion synthesis (sfx-v6), WSOLA pitch-locked time-stretching, Atelier 4.0 chart workshop (6-level MIP WaveformCache and 6-rule Playability Doctor), Replay Theater & Performance Analytics v2, and 21 original Suno OGG tracks across 61 authored charts (Lv.2.5 to Master 15.0).
+- Repository and releases: https://github.com/NeonX-Studio/Sakura
 - **Light** is an AI-native systemic narrative RPG prototype set in Light City, a three-layer underground civilization built after a surface catastrophe.
 - The project uses a bounded AI reasoning layer for context-aware dialogue, tasks, and event proposals while gameplay rules, permissions, world state, and persistence remain authoritative.
 - Publicly stated technology direction: Unreal Engine 5.8.3 and C++.
