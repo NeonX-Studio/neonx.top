@@ -7,6 +7,7 @@ NeonX Studio is an independent creative studio at the intersection of games and 
 - Projects: https://neonx.top/projects.html
 - Sakura · 樱: https://neonx.top/sakura.html
 - Light · 光: https://neonx.top/light.html
+- Technology & Civilization · 科技与文明: https://neonx.top/technology-and-civilization.html
 - Journal: https://neonx.top/journal.html
 - Contact: https://neonx.top/contact.html
 - Public email: neon_x_studio@163.com
@@ -22,7 +23,10 @@ NeonX Studio is an independent creative studio at the intersection of games and 
 - Bounded AI architecture: a server-authoritative Light AI Gateway (pairing the JEV bounded candidate selector with frontier LLM orchestration) proposes dialogue, tasks, and events without mutating state directly; secrecy-filtered RAG intersected with 4-channel NPC perception forms credibility-tagged BeliefSets alongside 6-axis emotion contagion, and every proposal is verified by a mandatory 4-state ULightNarrativeArbitrator (Accept, Repair, Retry, RejectOrPause) before committing to the C++ WorldCommand ledger.
 - Engineered for Windows PC (x64) in Unreal Engine 5.9 and C++ (MegaLights, Substrate PBR, AVBOIT, hybrid PCG 5.9, MetaHuman/Mutable, on-device NNE LiteRT / Learning Agents, and a Reference-First 1:1 hard-surface pipeline).
 - Public showcase and architecture documentation: https://github.com/NeonX-Studio/Light-Showcase (including https://github.com/NeonX-Studio/Light-Showcase/blob/main/docs/ARCHITECTURE.md). The core Light development repository (NeonX-Studio/Light), game source code, authored datasets, internal prompts, and production assets remain private.
-- **Minecraft Technology & Civilization** is a family of independent NeoForge mods for Minecraft.
+- **Technology & Civilization · 科技与文明** (`Minecraft Technology & Civilization`, v0.7.0 *Steam & Current*, Open-Source Modular Simulation) is a family of 18 independently playable NeoForge 26.3 mods (Java 25, MIT license) for Minecraft Java Edition spanning 11 eras from Stone Age bands to Space Age Mars colonization (~407-hour standard campaign).
+- Simulates a 163,840×81,920-block (~1:250 Earth) planet with seamless east-west wrap, Y = -512..1024 vertical relief, tectonic/hydrological/5,000-year historical precomputation (≤ 100s), a 4-tier NPC/civilization simulation LOD (up to 500 embodied L0 NPCs and 20,000–80,000 abstract L3 citizens within a ≤ 10.25 ms/tick mod budget across 51,200 regional cells and 18 RegionLayers), tech-gated Atlas cartography, and 128x LabPBR 1.3 textures for Sodium and Iris.
+- Current v0.7.0 implementation completes Stages P0–P5 (Eras E0 Stone through E7 Electric: 272 non-placeholder technologies implemented out of 370 defined technologies / 360+ design baseline in the validated registry DAG; Eras E8–E10 covering aviation, nuclear power, computing, orbital stations, Moon, and Mars colonization are scheduled in Roadmap Stages P6–P7).
+- Showcase: https://neonx.top/technology-and-civilization.html
 - Repository: https://github.com/NeonX-Studio/minecraft-technology-and-civilization
 
 ## Editorial boundaries

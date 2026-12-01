@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="content-language" content="en">
+  <meta name="theme-color" content="#000211">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Technology &amp; Civilization · 科技与文明 is NeonX Studio's open-source 18-module NeoForge 26.3 simulation for Minecraft: lead a Stone Age band across an Earth-like planet through 11 eras, with 272 technologies implemented in v0.7 and Mars colonization on the roadmap.">
+  <link rel="canonical" href="https://neonx.top/technology-and-civilization.html">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/brand/favicon/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/brand/favicon/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/brand/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="NeonX Studio">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Technology &amp; Civilization · 科技与文明 | Open-Source Minecraft Simulation by NeonX Studio">
+  <meta property="og:description" content="A planet with laws. A civilization with memory. Explore 18 independent NeoForge 26.3 mods, 4-tier NPC LOD, and 11 eras—with 272 technologies live in v0.7 (Steam &amp; Current).">
+  <meta property="og:url" content="https://neonx.top/technology-and-civilization.html">
+  <meta property="og:image" content="https://neonx.top/assets/projects/tc/tc-social-1280x640.png">
+  <meta property="og:image:alt" content="Technology &amp; Civilization · 科技与文明 v0.7 showcase keyart">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Technology &amp; Civilization · 科技与文明 | NeonX Studio">
+  <meta name="twitter:description" content="18 NeoForge 26.3 mods, 163,840×81,920 Earth-like worlds, 4-tier NPC simulation LOD, and 272 technologies playable through the Electric Age in v0.7.">
+  <meta name="twitter:image" content="https://neonx.top/assets/projects/tc/tc-social-1280x640.png">
+  <title>Technology &amp; Civilization · 科技与文明 | NeonX Studio</title>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[{"@type":["CreativeWork","SoftwareSourceCode","SoftwareApplication"],"@id":"https://neonx.top/technology-and-civilization.html#tc","name":"Minecraft Technology & Civilization","alternateName":["Technology & Civilization · 科技与文明","Technology and Civilization","科技与文明","文明与科技"],"url":"https://neonx.top/technology-and-civilization.html","softwareVersion":"0.7.0","applicationCategory":"GameApplication","operatingSystem":"Windows, macOS, Linux (Minecraft Java Edition 26.3 / NeoForge 26.3.0.101)","programmingLanguage":"Java 25","license":"https://opensource.org/licenses/MIT","codeRepository":"https://github.com/NeonX-Studio/minecraft-technology-and-civilization","image":"https://neonx.top/assets/projects/tc/tc-social-1280x640.png","description":"An open-source family of 18 independent NeoForge 26.3 mods for Minecraft Java Edition simulating civilization progression across 11 eras—from Stone Age bands on a 163,840×81,920 Earth-like planet to Industrial power grids in v0.7 (272 implemented technologies) and orbital Mars colonization on the P6–P7 roadmap (370 defined technologies).","creator":{"@id":"https://neonx.top/#organization"},"mainEntityOfPage":{"@id":"https://neonx.top/technology-and-civilization.html#webpage"}},{"@type":"WebPage","@id":"https://neonx.top/technology-and-civilization.html#webpage","url":"https://neonx.top/technology-and-civilization.html","name":"Technology & Civilization · 科技与文明 | NeonX Studio","description":"Explore NeonX Studio's 18-module NeoForge 26.3 civilization simulation for Minecraft: planetary tectonics, 4-tier NPC LOD, 11 eras, and 272 implemented technologies in v0.7.","isPartOf":{"@id":"https://neonx.top/#website"},"about":{"@id":"https://neonx.top/technology-and-civilization.html#tc"},"breadcrumb":{"@id":"https://neonx.top/technology-and-civilization.html#breadcrumb"},"inLanguage":"en"},{"@type":"BreadcrumbList","@id":"https://neonx.top/technology-and-civilization.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://neonx.top/"},{"@type":"ListItem","position":2,"name":"Projects","item":"https://neonx.top/projects.html"},{"@type":"ListItem","position":3,"name":"Technology & Civilization · 科技与文明","item":"https://neonx.top/technology-and-civilization.html"}]},{"@type":"Organization","@id":"https://neonx.top/#organization","name":"NeonX Studio","url":"https://neonx.top/","email":"mailto:neon_x_studio@163.com","sameAs":["https://github.com/NeonX-Studio"]}]}
+  </script>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link visually-hidden" href="#tc-title">Skip to content</a>
+  <div class="page">
+    <header class="header wrap">
+      <a class="brand" href="/" aria-label="NeonX Studio home"><img class="brand-mark" src="assets/brand/web/neonx-mark.svg" alt="" width="684" height="643"><img class="brand-word" src="assets/brand/web/neonx-wordtype.svg" alt="NeonX Studio" width="806" height="80"></a>
+      <div class="header-right"><nav class="nav" aria-label="Primary navigation"><a href="/">Home</a><a href="projects.html" aria-current="page">Projects</a><a href="about.html">About</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></nav><a class="header-action" href="contact.html">Connect ↗</a></div>
+    </header>
+
+    <main id="main-content" class="subpage wrap">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="projects.html">Projects</a><span aria-hidden="true">/</span><span aria-current="page">Technology &amp; Civilization · <span lang="zh-CN">科技与文明</span></span></nav>
+
+      <section class="project-hero" aria-labelledby="tc-title">
+        <div>
+          <span class="project-card-kicker">NEONX STUDIO / OPEN-SOURCE MODULAR SIMULATION · v0.7</span>
+          <h1 id="tc-title" tabindex="-1"><span>Technology</span> &amp; Civilization · <em class="tc-glyph" lang="zh-CN">科技与文明</em></h1>
+          <p class="tc-tagline">A planet with laws. A civilization with memory. <span lang="zh-CN">有规律的星球，有记忆的文明。</span></p>
+          <p class="project-hero-copy">Lead a band of five from knapped river flint toward interplanetary settlement on a procedurally simulated, <code>163,840×81,920</code>-block Earth-like world. Engineered as 18 independently playable NeoForge 26.3 mods under the MIT license, every road surveyed, forest cleared, treaty broken, and regional power grid wired writes permanently into world history—with <strong>272 technologies playable through Stage P5 (<code>E0–E7</code>) in v0.7.0</strong> and orbital Mars colonization mapped across Stages P6–P7 (<code>370</code> defined technologies).</p>
+          <div class="project-hero-actions">
+            <a class="connect" href="https://github.com/NeonX-Studio/minecraft-technology-and-civilization" target="_blank" rel="noopener noreferrer">Open GitHub repository <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#tc-eras">Explore 11 eras <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="journal.html#tc-living-planet">Read design journal <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <figure class="project-art sakura-stage-frame">
+          <img
+            src="assets/projects/tc/tc-keyart.webp"
+            alt="Blender Cycles and 128x LabPBR diorama spanning Stone Age hearths, waterwheel shafting, Stage P5 steam locomotive railways, HV transmission towers, and a holographic planetary globe"
+            width="1600"
+            height="900"
+            fetchpriority="high"
+          >
+          <div class="sakura-stage-bar">
+            <span>CYCLES + 128X LABPBR · STAGE P5 STEAM &amp; CURRENT (v0.7.0)</span>
+            <button
+              type="button"
+              class="stage-motion-toggle"
+              data-lightbox-src="assets/projects/tc/tc-keyart.webp"
+              data-lightbox-alt="Blender Cycles and 128x LabPBR diorama spanning Stone Age hearths, waterwheel shafting, Stage P5 steam locomotive railways, HV transmission towers, and a holographic planetary globe"
+              data-lightbox-title="Technology &amp; Civilization · 科技与文明 — Progression Diorama"
+              data-lightbox-caption="Blender Cycles + 128x LabPBR 1.3 keyart tracing civilization progression from E0 Tribal Hearths and E4 waterwheel shafting to v0.7 Stage P5 steam railways, Bessemer steelworks, HV grids, and orbital telemetry."
+            >Inspect keyart ↗</button>
+          </div>
+        </figure>
+      </section>
+
+      <dl class="project-facts project-facts--four">
+        <div>
+          <dt>LIVING PLANET</dt>
+          <dd><code>163,840×81,920</code> blocks (<code>~1:250</code> Earth) with seamless east-west wrap, <code>Y = -512..1024</code> relief, plate tectonics, 48-day years, and <code>5,000</code> years of precomputed history in <code>≤ 100s</code>.</dd>
+        </div>
+        <div>
+          <dt>18 INDEPENDENT MODS</dt>
+          <dd><code>3</code> core contracts and <code>15</code> standalone-capable theme mods sharing <code>18</code> binary <code>RegionLayer</code>s across <code>51,200</code> cells and <code>2,827</code> verified registry IDs.</dd>
+        </div>
+        <div>
+          <dt>11 ERAS · v0.7 LIVE</dt>
+          <dd><code>272</code> non-placeholder technologies implemented across <code>E0</code> Stone through <code>E7</code> Electric in <code>v0.7.0</code>, inside a validated <code>370</code>-node DAG (<code>360+</code> baseline) reaching <code>E10</code> Space.</dd>
+        </div>
+        <div>
+          <dt>4-TIER LOD &amp; PBR</dt>
+          <dd>Up to <code>500</code> embodied <code>L0</code> NPCs and <code>20k–80k</code> abstract citizens within <code>≤ 10.25 ms/tick</code>, paired with <code>128x</code> LabPBR 1.3 textures for Sodium &amp; Iris.</dd>
+        </div>
+      </dl>
+
+      <section class="section-body" aria-labelledby="tc-pillars-heading">
+        <h2 id="tc-pillars-heading">Visible processes.<br><span>Reversible consequences.</span></h2>
+        <div>
+          <p>Most progression packs equate advancement with faster crafting menus and personal survival meters. Technology &amp; Civilization · <span lang="zh-CN">科技与文明</span> removes personal thirst, body temperature, and sanity bars altogether—shifting survival pressure to the settlement and planetary scale: grain reserves across a 12-day winter, clean water in dense cities, arbitrage-free caravan supply, and rival nations that remember broken treaties.</p>
+          <p>Every era introduces a distinct gameplay verb, a wider spatial horizon, and a sharper cartographic lens. Tin forms near granite intrusions; coal lies in ancient swamp strata; waterwheels turn physical <code>SU</code> shaft networks; block-signaled railways interlock across unloaded chunks; and industrial emissions gradually warm regional climates until civic statutes and engineering reverse the load.</p>
+          <dl class="feature-list">
+            <div>
+              <dt>Knowledge First</dt>
+              <dd>Technologies unlock only after hands-on observation and practice—knapping flint on a <code>5×5</code> grid, tending hearth councils, inspecting strata in <code>V</code> Observation Mode, or excavating ruins—before Research Points convert discovery into shared civic capability.</dd>
+            </div>
+            <div>
+              <dt>4-Tier NPC LOD</dt>
+              <dd>A unified <code>tcivilization:person</code> architecture transitions seamlessly from per-tick <code>L0</code> embodied residents within <code>128</code> blocks to 20-tick <code>L1</code> proxies, hourly <code>L2</code> unloaded settlements, and daily <code>L3</code> AI civilizations inside a strict <code>10.25 ms/tick</code> server budget.</dd>
+            </div>
+            <div>
+              <dt>Modular Contract</dt>
+              <dd>Install the full 18-mod family for a <code>~407h</code> civilization campaign, or pair any single theme mod with Core. Missing-mod resolvers automatically substitute keystone stubs across <code>306</code> cross-mod hooks so every subset stays completable.</dd>
+            </div>
+            <div>
+              <dt>Tech-Gated Atlas</dt>
+              <dd>Cartography evolves alongside science: <code>E0</code> begins with a fading memory map and zero coordinates; <code>E3</code> unlocks surveyed <code>r=64</code> minimaps; <code>E5</code> charts ocean graticules; <code>E6–E7</code> wire contour, geology, railway, and live telegraph layers; <code>E8–E10</code> add radar, GIS, and orbital GPS.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="tc-section tc-deferred" id="tc-eras" aria-labelledby="tc-eras-heading">
+        <div class="sakura-section-head">
+          <div>
+            <span class="project-card-kicker">PROGRESSION ARCHITECTURE · E0 STONE TO E10 SPACE</span>
+            <h2 id="tc-eras-heading">Eleven eras.<br><span>272 playable techs in v0.7.</span></h2>
+          </div>
+          <p>Stages <code>P0–P5</code> (<code>v0.7.0</code>, <em>Steam &amp; Current</em> / <span lang="zh-CN">蒸汽与电</span>) are implemented and verified end-to-end across <code>E0–E7</code>. Eras <code>E8–E10</code> (<code>98</code> defined technologies) are specified in the <code>370</code>-node registry DAG and scheduled next in Roadmap Stages <code>P6–P7</code>.</p>
+        </div>
+
+        <div class="tc-era-explorer" data-era-explorer>
+          <div class="tc-era-tablist" role="tablist" aria-labelledby="tc-eras-heading">
+            <button type="button" role="tab" class="tc-era-tab" id="era-tab-e0" aria-selected="true" tabindex="0" focusgroupstart><span class="tc-era-code">E0</span> Stone · <span lang="zh-CN">石器</span></button>
+            <button type="button" role="tab" class="tc-era-tab" id="era-tab-e1" aria-selected="false" tabindex="-1"><span class="tc-era-code">E1</span> Neolithic · <span lang="zh-CN">新石器</span></button>
+            <button type="button" role="tab" class="tc-era-tab" id="era-tab-e2" aria-selected="false" tabindex="-1"><span class="tc-era-code">E2</span> Bronze · <span lang="zh-CN">青铜</span></button>
+            <button type="button" role="tab" class="tc-era-tab" id="era-tab-e3" aria-selected="false" tabindex="-1"><span class="tc-era-code">E3</span> Iron · <span lang="zh-CN">铁器</span></button>
+            <button type="button" role="tab" class="tc-era-tab" id="era-tab-e4" aria-selected="false" tabindex="-1"><span class="tc-era-code">E4</span> Medieval · <span lang="zh-CN">中世纪</span></button>
+            <button type="button" role="tab" class="tc-era-tab" id="era-tab-e5" aria-selected="false" tabindex="-1"><span class="tc-era-code">E5</span> Sail · <span lang="zh-CN">大航海</span></button>
+            <button type="button" role="tab" class="tc-era-tab" id="era-tab-e6" aria-selected="false" tabindex="-1"><span class="tc-era-code">E6</span> Industrial · <span lang="zh-CN">工业</span></button>
+            <button type="button" role="tab" class="tc-era-tab" id="era-tab-e7" aria-selected="false" tabindex="-1"><span class="tc-era-code">E7</span> Electric · <span lang="zh-CN">电气</span></button>
+            <button type="button" role="tab" class="tc-era-tab tc-era-tab--roadmap" id="era-tab-e8" aria-selected="false" tabindex="-1"><span class="tc-era-code">E8</span> Atomic · <span lang="zh-CN">原子</span></button>
+            <button type="button" role="tab" class="tc-era-tab tc-era-tab--roadmap" id="era-tab-e9" aria-selected="false" tabindex="-1"><span class="tc-era-code">E9</span> Information · <span lang="zh-CN">信息</span></button>
+            <button type="button" role="tab" class="tc-era-tab tc-era-tab--roadmap" id="era-tab-e10" aria-selected="false" tabindex="-1"><span class="tc-era-code">E10</span> Space · <span lang="zh-CN">太空</span></button>
+          </div>
+
+          <div class="tc-era-panels">
+            <div role="tabpanel" id="era-panel-e0" aria-labelledby="era-tab-e0" tabindex="0">
+              <div class="tc-era-card">
+                <div class="tc-era-head">
+                  <div>
+                    <span class="tc-era-id">ERA E0 · <code>stone</code> · 4h std (4h cumulative)</span>
+                    <h3>Stone Age · <span lang="zh-CN">石器时代</span></h3>
+                  </div>
+                  <span class="tc-badge tc-badge--live">v0.7 Live · 19 Techs</span>
+                </div>
+                <dl class="tc-era-grid">
+                  <div><dt>Gameplay Verbs</dt><dd>Forage, knap flint on a <code>5×5</code> grid, make fire, hunt, pitch shelter, scout paths.</dd></div>
+                  <div><dt>Spatial Horizon &amp; Energy</dt><dd>Camp (<code>~100</code> blocks) · Human labor &amp; fire · Flint, stone, wood, bone, hide, plant fiber.</dd></div>
+                  <div><dt>Settlement &amp; Economy</dt><dd><code>Camp</code> · Band kinship &amp; gift economy (starting band: <code>Player + 4 kin</code>, zero currency).</dd></div>
+                  <div><dt>Atlas Capability</dt><dd><strong>Memory Map</strong>: hazy terrain sketch that fades over time; no coordinates or minimap.</dd></div>
+                  <div><dt>Keystone Milestone</dt><dd><strong>Tribal Hearth</strong> (<span lang="zh-CN">部落火塘</span>): place settlement core and build 3 shelters (<code>Pop ≥ 6</code>).</dd></div>
+                  <div><dt>Transition Keystones (4)</dt><dd><code>stone/fire_making</code> · <code>stone/knapping</code> · <code>stone/foraging_lore</code> · <code>stone/shelter_building</code></dd></div>
+                </dl>
+              </div>
+            </div>
+
+            <div role="tabpanel" id="era-panel-e1" aria-labelledby="era-tab-e1" hidden="until-found">
+              <div class="tc-era-card">
+                <div class="tc-era-head">
+                  <div>
+                    <span class="tc-era-id">ERA E1 · <code>neolithic</code> · 10h std (14h cumulative)</span>
+                    <h3>Neolithic Age · <span lang="zh-CN">新石器与农耕</span></h3>
+                  </div>
+                  <span class="tc-badge tc-badge--live">v0.7 Live · 35 Techs (54 Cumul.)</span>
+                </div>
+                <dl class="tc-era-grid">
+                  <div><dt>Gameplay Verbs</dt><dd>Settle, sow wild cultivars, domesticate herds, fire pit pottery, weave linen, store seasonal grain.</dd></div>
+                  <div><dt>Spatial Horizon &amp; Energy</dt><dd>River Valley (<code>~500</code> blocks) · Human &amp; early draft labor · Pottery, linen, mudbrick, mortar.</dd></div>
+                  <div><dt>Settlement &amp; Economy</dt><dd><code>Village</code> · Reciprocal barter exchange and shared seasonal granary ledgers.</dd></div>
+                  <div><dt>Atlas Capability</dt><dd><strong>Hand-Drawn Map</strong> item and <code>8</code> named landmark waypoints (<code>B</code> / <code>Shift+B</code>).</dd></div>
+                  <div><dt>Keystone Milestone</dt><dd><strong>First Granary</strong> (<span lang="zh-CN">第一粮仓</span>): store 1 full 12-day season of grain for all residents (<code>Pop ≥ 20</code>).</dd></div>
+                  <div><dt>Transition Keystones (4)</dt><dd><code>neolithic/cultivation</code> · <code>neolithic/animal_husbandry</code> · <code>neolithic/pottery</code> · <code>neolithic/weaving</code></dd></div>
+                </dl>
+              </div>
+            </div>
+
+            <div role="tabpanel" id="era-panel-e2" aria-labelledby="era-tab-e2" hidden="until-found">
+              <div class="tc-era-card">
+                <div class="tc-era-head">
+                  <div>
+                    <span class="tc-era-id">ERA E2 · <code>bronze</code> · 18h std (32h cumulative)</span>
+                    <h3>Bronze Age · <span lang="zh-CN">青铜时代</span></h3>
+                  </div>
+                  <span class="tc-badge tc-badge--live">v0.7 Live · 35 Techs (89 Cumul.)</span>
+                </div>
+                <dl class="tc-era-grid">
+                  <div><dt>Gameplay Verbs</dt><dd>Prospect host-rock outcrops, mine, smelt, alloy copper and tin, inscribe clay/stone, haul ox-cart cargo.</dd></div>
+                  <div><dt>Spatial Horizon &amp; Energy</dt><dd>Watershed (<code>~2,000</code> blocks) · Charcoal kilns &amp; draft animals · Copper, tin, bronze, gold, silver.</dd></div>
+                  <div><dt>Settlement &amp; Economy</dt><dd><code>Town</code> · Commodity money backed by measured grain and weighed silver.</dd></div>
+                  <div><dt>Atlas Capability</dt><dd>Surveyed landmarks, road signposts, <code>32</code> waypoints, and inscribed stele territory records.</dd></div>
+                  <div><dt>Keystone Milestone</dt><dd><strong>Stele of Law</strong> (<span lang="zh-CN">律法石碑</span>, <code>tccommons:law_stele</code>): council hall + first legal code (<code>Pop ≥ 50</code>).</dd></div>
+                  <div><dt>Transition Keystones (4)</dt><dd><code>bronze/smelting</code> · <code>bronze/alloying</code> · <code>bronze/writing</code> · <code>bronze/the_wheel</code></dd></div>
+                </dl>
+              </div>
+            </div>
+
+            <div role="tabpanel" id="era-panel-e3" aria-labelledby="era-tab-e3" hidden="until-found">
+              <div class="tc-era-card">
+                <div class="tc-era-head">
+                  <div>
+                    <span class="tc-era-id">ERA E3 · <code>iron</code> · 25h std (57h cumulative)</span>
+                    <h3>Iron Age · <span lang="zh-CN">铁器时代</span></h3>
+                  </div>
+                  <span class="tc-badge tc-badge--live">v0.7 Live · 38 Techs (127 Cumul.)</span>
+                </div>
+                <dl class="tc-era-grid">
+                  <div><dt>Gameplay Verbs</dt><dd>Forge bloomery iron, mint coinage, grade paved roads, levy civic taxes, fortify walls, legislate.</dd></div>
+                  <div><dt>Spatial Horizon &amp; Energy</dt><dd>Region (<code>~5,000</code> blocks) · Bellows furnaces · Bloomery iron, carburized steel, lime mortar, glass.</dd></div>
+                  <div><dt>Settlement &amp; Economy</dt><dd><code>City</code> · State-minted coinage and physical caravan market contracts across regions.</dd></div>
+                  <div><dt>Atlas Capability</dt><dd>Road surveying + <strong>first HUD Minimap</strong> (<code>N</code>, <code>r = 64</code> across surveyed regional cells).</dd></div>
+                  <div><dt>Keystone Milestone</dt><dd><strong>Great Road</strong> (<span lang="zh-CN">大道</span>): connect 2 settlements ≥ <code>1,000</code> blocks apart with paved road (<code>Pop ≥ 120</code>).</dd></div>
+                  <div><dt>Transition Keystones (4)</dt><dd><code>iron/bloomery</code> · <code>iron/coinage</code> · <code>iron/road_building</code> · <code>iron/masonry</code></dd></div>
+                </dl>
+              </div>
+            </div>
+
+            <div role="tabpanel" id="era-panel-e4" aria-labelledby="era-tab-e4" hidden="until-found">
+              <div class="tc-era-card">
+                <div class="tc-era-head">
+                  <div>
+                    <span class="tc-era-id">ERA E4 · <code>medieval</code> · 35h std (92h cumulative)</span>
+                    <h3>Medieval Age · <span lang="zh-CN">中世纪</span></h3>
+                  </div>
+                  <span class="tc-badge tc-badge--live">v0.7 Live · 38 Techs (165 Cumul.)</span>
+                </div>
+                <dl class="tc-era-grid">
+                  <div><dt>Gameplay Verbs</dt><dd>Harness river waterwheels &amp; windmills, charter guilds, press paper, excavate canal locks, build castles.</dd></div>
+                  <div><dt>Spatial Horizon &amp; Energy</dt><dd>Kingdom (<code>~10,000</code> blocks) · Mechanical <code>SU</code> shafting · Cast iron, paper, brick, glazed tile.</dd></div>
+                  <div><dt>Settlement &amp; Economy</dt><dd><code>City</code> · Minted coinage paired with inter-city merchant bills of exchange.</dd></div>
+                  <div><dt>Atlas Capability</dt><dd>Magnetic <strong>compass bar</strong>; surveyed minimap expanded to <code>r = 128</code>; <code>64</code> waypoints.</dd></div>
+                  <div><dt>Keystone Milestone</dt><dd><strong>Academy</strong> (<span lang="zh-CN">学府</span>): construct a research academy and shelve <code>20</code> authored books (<code>Pop ≥ 300</code>).</dd></div>
+                  <div><dt>Transition Keystones (4)</dt><dd><code>medieval/water_power</code> · <code>medieval/papermaking</code> · <code>medieval/guilds</code> · <code>medieval/magnetic_compass</code></dd></div>
+                </dl>
+              </div>
+            </div>
+
+            <div role="tabpanel" id="era-panel-e5" aria-labelledby="era-tab-e5" hidden="until-found">
+              <div class="tc-era-card">
+                <div class="tc-era-head">
+                  <div>
+                    <span class="tc-era-id">ERA E5 · <code>renaissance</code> · 40h std (132h cumulative)</span>
+                    <h3>Age of Sail · <span lang="zh-CN">文艺复兴与大航海</span></h3>
+                  </div>
+                  <span class="tc-badge tc-badge--live">v0.7 Live · 36 Techs (201 Cumul.)</span>
+                </div>
+                <dl class="tc-era-grid">
+                  <div><dt>Gameplay Verbs</dt><dd>Sail deep oceans, celestial-navigate, charter banks, set movable type, run controlled experiments.</dd></div>
+                  <div><dt>Spatial Horizon &amp; Energy</dt><dd>Continents &amp; Oceans (<code>~30,000</code> blocks) · Wind &amp; water trip-hammers · Gunpowder, lead type, precision brass.</dd></div>
+                  <div><dt>Settlement &amp; Economy</dt><dd><code>City</code> · Fractional banking, maritime insurance contracts, and paper currency.</dd></div>
+                  <div><dt>Atlas Capability</dt><dd><strong>Nautical Charts</strong>: latitude/longitude graticules, continental coastlines, and ocean-current vectors.</dd></div>
+                  <div><dt>Keystone Milestone</dt><dd><strong>Overseas Trading Post</strong> (<span lang="zh-CN">远洋贸易站</span>): sustain an intercontinental post for 2 seasons (<code>Pop ≥ 700</code>).</dd></div>
+                  <div><dt>Transition Keystones (4)</dt><dd><code>renaissance/printing_press</code> · <code>renaissance/scientific_method</code> · <code>renaissance/celestial_navigation</code> · <code>renaissance/banking</code></dd></div>
+                </dl>
+              </div>
+            </div>
+
+            <div role="tabpanel" id="era-panel-e6" aria-labelledby="era-tab-e6" hidden="until-found">
+              <div class="tc-era-card">
+                <div class="tc-era-head">
+                  <div>
+                    <span class="tc-era-id">ERA E6 · <code>industrial</code> · 55h std (187h cumulative)</span>
+                    <h3>Industrial Age · <span lang="zh-CN">工业时代</span></h3>
+                  </div>
+                  <span class="tc-badge tc-badge--live">v0.7 Live (Stage P5) · 38 Techs (239 Cumul.)</span>
+                </div>
+                <dl class="tc-era-grid">
+                  <div><dt>Gameplay Verbs</dt><dd>Fire steam boilers, machine precision parts, blow Bessemer steel, lay signaled rail, dispatch freight consists.</dd></div>
+                  <div><dt>Spatial Horizon &amp; Energy</dt><dd>Transcontinental (<code>~60,000</code> blocks) · Coal &amp; high-pressure steam · Wrought iron, Bessemer steel, coke.</dd></div>
+                  <div><dt>Settlement &amp; Economy</dt><dd><code>Metropolis</code> · Central banking, industrial stock exchanges, and scheduled rail freight.</dd></div>
+                  <div><dt>Atlas Capability</dt><dd><strong>Triangulation</strong>: topographic contour lines, host-rock geological strata, and live <code>TrackGraph</code> overlays.</dd></div>
+                  <div><dt>Keystone Milestone</dt><dd><strong>Trunk Railway</strong> (<span lang="zh-CN">干线铁路</span>): ≥ <code>5,000</code> blocks of block-signaled rail linking 3 cities (<code>Pop ≥ 1,500</code>).</dd></div>
+                  <div><dt>Transition Keystones (4)</dt><dd><code>industrial/steam_engine</code> · <code>industrial/steelmaking</code> · <code>industrial/machine_tools</code> · <code>industrial/railway</code></dd></div>
+                </dl>
+              </div>
+            </div>
+
+            <div role="tabpanel" id="era-panel-e7" aria-labelledby="era-tab-e7" hidden="until-found">
+              <div class="tc-era-card">
+                <div class="tc-era-head">
+                  <div>
+                    <span class="tc-era-id">ERA E7 · <code>electric</code> · 55h std (242h cumulative)</span>
+                    <h3>Electric Age · <span lang="zh-CN">电气时代</span></h3>
+                  </div>
+                  <span class="tc-badge tc-badge--live">v0.7 Live Frontier (Stage P5) · 33 Techs (272 Cumul.)</span>
+                </div>
+                <dl class="tc-era-grid">
+                  <div><dt>Gameplay Verbs</dt><dd>Spin hydro/thermal alternators, step up <code>LV/MV/HV</code> grids, string telegraph lines, synthesize industrial chemicals.</dd></div>
+                  <div><dt>Spatial Horizon &amp; Energy</dt><dd>Global Comms · Hydroelectric, thermal &amp; petroleum · Electrolytic copper, rubber, aluminum, concrete.</dd></div>
+                  <div><dt>Settlement &amp; Economy</dt><dd><code>Metropolis</code> · Telegraph wire transfers and cross-civilization <code>VU</code> currency clearing.</dd></div>
+                  <div><dt>Atlas Capability</dt><dd><strong>Telegraph Atlas</strong>: live remote settlement telemetry, grid load inspection, and synoptic weather layers.</dd></div>
+                  <div><dt>Keystone Milestone</dt><dd><strong>Regional Grid</strong> (<span lang="zh-CN">区域电网</span>): power 5 settlements simultaneously on one connected HV grid (<code>Pop ≥ 3,000</code>).</dd></div>
+                  <div><dt>Transition Keystones (4)</dt><dd><code>electric/power_grid</code> · <code>electric/internal_combustion</code> · <code>electric/industrial_chemistry</code> · <code>electric/telegraphy</code></dd></div>
+                </dl>
+              </div>
+            </div>
+
+            <div role="tabpanel" id="era-panel-e8" aria-labelledby="era-tab-e8" hidden="until-found">
+              <div class="tc-era-card">
+                <div class="tc-era-head">
+                  <div>
+                    <span class="tc-era-id">ERA E8 · <code>atomic</code> · 55h std (297h cumulative)</span>
+                    <h3>Atomic &amp; Aviation Age · <span lang="zh-CN">原子与航空</span></h3>
+                  </div>
+                  <span class="tc-badge tc-badge--roadmap">Roadmap Stage P6 (v0.8) · 32 Defined Techs</span>
+                </div>
+                <dl class="tc-era-grid">
+                  <div><dt>Planned Verbs</dt><dd>Fly scheduled aircraft, track airspace via radar, sustain nuclear fission, fractionate petrochemicals, build highways.</dd></div>
+                  <div><dt>Spatial Horizon &amp; Energy</dt><dd>Global Air Routes · Pressurized fission &amp; gas turbines · Polymers, alloy steel, enriched uranium, early semiconductors.</dd></div>
+                  <div><dt>Settlement &amp; Economy</dt><dd><code>Megacity</code> · International monetary clearing and intercontinental air-freight corridors.</dd></div>
+                  <div><dt>Atlas Capability</dt><dd><strong>Aerial Photography</strong> wide high-resolution coverage + active <strong>radar</strong> moving-target overlay.</dd></div>
+                  <div><dt>Keystone Milestone</dt><dd><strong>Intercontinental Air Route</strong> (<span lang="zh-CN">洲际航线</span>): 1 full 48-day year of scheduled transoceanic flight (<code>Pop ≥ 5,000</code>).</dd></div>
+                  <div><dt>Transition Keystones (4)</dt><dd><code>atomic/nuclear_fission</code> · <code>atomic/transistor</code> · <code>atomic/powered_flight</code> · <code>atomic/radar</code></dd></div>
+                </dl>
+              </div>
+            </div>
+
+            <div role="tabpanel" id="era-panel-e9" aria-labelledby="era-tab-e9" hidden="until-found">
+              <div class="tc-era-card">
+                <div class="tc-era-head">
+                  <div>
+                    <span class="tc-era-id">ERA E9 · <code>information</code> · 50h std (347h cumulative)</span>
+                    <h3>Information Age · <span lang="zh-CN">信息时代</span></h3>
+                  </div>
+                  <span class="tc-badge tc-badge--roadmap">Roadmap Stage P6 (v0.8) · 31 Defined Techs</span>
+                </div>
+                <dl class="tc-era-grid">
+                  <div><dt>Planned Verbs</dt><dd>Fabricate ICs, program automated dispatch, containerize multimodal freight, balance smart renewables, launch orbital rockets.</dd></div>
+                  <div><dt>Spatial Horizon &amp; Energy</dt><dd>Global Network + LEO · Solar PV, wind turbines &amp; smart storage · Silicon wafers, carbon composites, Li-ion cells.</dd></div>
+                  <div><dt>Settlement &amp; Economy</dt><dd><code>Megacity</code> · Instant electronic clearing and automated global supply-chain routing.</dd></div>
+                  <div><dt>Atlas Capability</dt><dd><strong>Planetary GIS</strong>: multi-layer spatial queries, ecological load forecasting, and automated corridor routing.</dd></div>
+                  <div><dt>Keystone Milestone</dt><dd><strong>First Satellite</strong> (<span lang="zh-CN">首颗人造卫星</span>): launch and sustain telemetry with an orbital satellite (<code>Pop ≥ 8,000</code>).</dd></div>
+                  <div><dt>Transition Keystones (4)</dt><dd><code>information/integrated_circuit</code> · <code>information/automation</code> · <code>information/computer_networks</code> · <code>information/rocketry</code></dd></div>
+                </dl>
+              </div>
+            </div>
+
+            <div role="tabpanel" id="era-panel-e10" aria-labelledby="era-tab-e10" hidden="until-found">
+              <div class="tc-era-card">
+                <div class="tc-era-head">
+                  <div>
+                    <span class="tc-era-id">ERA E10 · <code>space</code> · 60h std (407h full campaign)</span>
+                    <h3>Space Age · <span lang="zh-CN">太空时代</span></h3>
+                  </div>
+                  <span class="tc-badge tc-badge--roadmap">Roadmap Stage P7 (v0.9) · 35 Defined Techs (370 Total)</span>
+                </div>
+                <dl class="tc-era-grid">
+                  <div><dt>Planned Verbs</dt><dd>Assemble orbital stations, dock transfer vehicles, sinter lunar regolith, harvest Helium-3, colonize Mars.</dd></div>
+                  <div><dt>Spatial Horizon &amp; Energy</dt><dd>Earth–Moon System &amp; Mars · Orbital solar, RTGs, advanced fission &amp; fusion · Titanium alloys, regolith, <code>He-3</code>.</dd></div>
+                  <div><dt>Settlement &amp; Economy</dt><dd><code>Megacity + Off-World Colonies</code> · Multi-planetary electronic clearing and closed-loop life support.</dd></div>
+                  <div><dt>Atlas Capability</dt><dd><strong>Satellite Imagery</strong>, exact block-level <strong>GPS</strong> coordinates, and full Lunar &amp; Martian planetary atlases.</dd></div>
+                  <div><dt>Keystone Milestone</dt><dd><strong>Self-Sustaining Mars Colony</strong> (<span lang="zh-CN">火星自给殖民地</span>): <code>50</code> colonists autonomous for 1 year without Earth resupply (<code>Pop ≥ 12,000</code>).</dd></div>
+                  <div><dt>Finale Keystones (4)</dt><dd><code>space/life_support</code> · <code>space/orbital_assembly</code> · <code>space/in_situ_resources</code> · <code>space/interplanetary_transfer</code></dd></div>
+                </dl>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tc-section tc-deferred" id="tc-modules" aria-labelledby="tc-modules-heading">
+        <div class="sakura-section-head">
+          <div>
+            <span class="project-card-kicker">MODULAR ECOSYSTEM · 18 NEOFORGE 26.3 SUBPROJECTS</span>
+            <h2 id="tc-modules-heading">Standalone depth.<br><span>Emergent cross-mod laws.</span></h2>
+          </div>
+          <p>Theme mods never hard-reference sibling blocks or items—save for <code>tcorbit</code> requiring <code>tcindustry</code> propellant and alloy chains. Instead, <code>306</code> bidirectional interactions communicate through Core events, <code>c:</code> tags, and <code>18</code> regional layers.</p>
+        </div>
+
+        <search class="tc-module-search" aria-label="Filter 18 NeoForge modules by domain">
+          <div class="tc-filter-bar" role="group" aria-label="Module domain filter">
+            <button type="button" class="tc-filter-btn" data-mod-filter="all" data-mod-label="all domains" aria-pressed="true">All Modules (18)</button>
+            <button type="button" class="tc-filter-btn" data-mod-filter="core" data-mod-label="Core Contracts" aria-pressed="false">Core Contracts (3)</button>
+            <button type="button" class="tc-filter-btn" data-mod-filter="planet" data-mod-label="Planet &amp; Biosphere" aria-pressed="false">Planet &amp; Biosphere (3)</button>
+            <button type="button" class="tc-filter-btn" data-mod-filter="production" data-mod-label="Production &amp; Logistics" aria-pressed="false">Production &amp; Logistics (2)</button>
+            <button type="button" class="tc-filter-btn" data-mod-filter="society" data-mod-label="Society, Economy &amp; Law" aria-pressed="false">Society, Economy &amp; Law (5)</button>
+            <button type="button" class="tc-filter-btn" data-mod-filter="lore-space" data-mod-label="Cartography, Lore &amp; Space" aria-pressed="false">Cartography, Lore &amp; Space (5)</button>
+          </div>
+          <p class="tc-filter-count" id="tc-mod-count" aria-live="polite">Showing all 18 independent NeoForge 26.3 modules</p>
+        </search>
+
+        <ul class="tc-mod-grid" role="list">
+          <li class="tc-mod-card" data-mod-group="core">
+            <div class="tc-mod-top"><code>tcivilization</code><span class="tc-mod-tag">Core Contract</span></div>
+            <h3>Civilization Core · <span lang="zh-CN">文明核心</span></h3>
+            <p>Shared civilization registry, <code>512×512</code> regional grid, embodied/abstract <code>tcivilization:person</code> entity, 4-tier LOD scheduler, event bus, and unified <code>J</code> management shell.</p>
+            <div class="tc-mod-meta"><span>Standalone</span><span>Layer: <code>civ</code></span><span>53 IDs</span></div>
+          </li>
+          <li class="tc-mod-card" data-mod-group="core">
+            <div class="tc-mod-top"><code>tctechnology</code><span class="tc-mod-tag">Core Contract</span></div>
+            <h3>Technology Core · <span lang="zh-CN">科技核心</span></h3>
+            <p>Data-driven 11-era 370-tech DAG, practice-driven Knowledge thresholds, Research Points, stone-knapping &amp; fire-making, recipe gating, era ceremonies, and missing-mod fallbacks.</p>
+            <div class="tc-mod-meta"><span>Req: <code>tcivilization</code></span><span><code>tctechnology.dat</code></span><span>85 IDs · 25 Techs (+41 stubs)</span></div>
+          </li>
+          <li class="tc-mod-card" data-mod-group="core">
+            <div class="tc-mod-top"><code>tcskills</code><span class="tc-mod-tag">Core Contract</span></div>
+            <h3>Skills · <span lang="zh-CN">技能成长</span></h3>
+            <p>Personal proficiency across <code>22</code> skills and <code>154</code> talents granting bounded craft, research, and field multipliers without gating shared civilization technology.</p>
+            <div class="tc-mod-meta"><span>100% Standalone</span><span><code>tcskills.dat</code></span><span>22 Skills · 154 Talents</span></div>
+          </li>
+          <li class="tc-mod-card" data-mod-group="planet">
+            <div class="tc-mod-top"><code>tcwildlands</code><span class="tc-mod-tag">Planet &amp; Biosphere</span></div>
+            <h3>Wildlands · <span lang="zh-CN">山河</span></h3>
+            <p>Plate tectonics, erosion, watersheds, hemisphere seasons, <code>87</code> host-rock × mineral ores, <code>Y = -512..1024</code> relief, seamless east-west wrap, and reversible climate load.</p>
+            <div class="tc-mod-meta"><span>Req: <code>tcivilization</code></span><span>Layers: <code>geo/climate/hydro</code></span><span>381 IDs · 15 Techs</span></div>
+          </li>
+          <li class="tc-mod-card" data-mod-group="planet">
+            <div class="tc-mod-top"><code>tcecology</code><span class="tc-mod-tag">Planet &amp; Biosphere</span></div>
+            <h3>Living Ecology · <span lang="zh-CN">生息</span></h3>
+            <p>Dynamic wildlife populations, animal tracking, seasonal migration corridors, food webs, forest succession, overhunting pressure, and ecotoxicology recovery.</p>
+            <div class="tc-mod-meta"><span>Req: <code>tcivilization</code></span><span>Layer: <code>ecosystem</code></span><span>190 IDs · 15 Techs</span></div>
+          </li>
+          <li class="tc-mod-card" data-mod-group="planet">
+            <div class="tc-mod-top"><code>tccultivation</code><span class="tc-mod-tag">Planet &amp; Biosphere</span></div>
+            <h3>Cultivation · <span lang="zh-CN">田园</span></h3>
+            <p>Soil N-P-K fertility dynamics, crop domestication and trait breeding, irrigation water rights, crop rotation, livestock husbandry, regional specialties, and preservation.</p>
+            <div class="tc-mod-meta"><span>Req: <code>tcivilization</code></span><span>Layer: <code>agri</code></span><span>200 IDs · 33 Techs</span></div>
+          </li>
+          <li class="tc-mod-card" data-mod-group="production">
+            <div class="tc-mod-top"><code>tcindustry</code><span class="tc-mod-tag">Production &amp; Logistics</span></div>
+            <h3>Industry · <span lang="zh-CN">工坊</span></h3>
+            <p>Visible physical manufacturing from pit kilns and bloomeries to <code>SU</code> shaft networks, Bessemer steel, machine tools, regional <code>LV/MV/HV</code> grids, and 3-stage wear maintenance.</p>
+            <div class="tc-mod-meta"><span>Req: <code>civ + tech</code></span><span>Layer: <code>emission</code></span><span>621 IDs · 71 Techs</span></div>
+          </li>
+          <li class="tc-mod-card" data-mod-group="production">
+            <div class="tc-mod-top"><code>tcnetworks</code><span class="tc-mod-tag">Production &amp; Logistics</span></div>
+            <h3>Networks · <span lang="zh-CN">通途</span></h3>
+            <p>Physical logistics spanning rafts, ox-carts, paved roads, canal locks, ocean galleons, block-signaled <code>TrackGraph</code> railways, telegraphy, aviation, and freight routing.</p>
+            <div class="tc-mod-meta"><span>Req: <code>tcivilization</code></span><span>Layer: <code>transport</code></span><span>210 IDs · 37 Techs</span></div>
+          </li>
+          <li class="tc-mod-card" data-mod-group="society">
+            <div class="tc-mod-top"><code>tcsettlements</code><span class="tc-mod-tag">Society, Economy &amp; Law</span></div>
+            <h3>Settlements · <span lang="zh-CN">聚落</span></h3>
+            <p>Autonomous NPC households, voxel room recognition, blueprint building, <code>40+</code> era-spanning professions, public sanitation, and civic growth from Camp to Megacity.</p>
+            <div class="tc-mod-meta"><span>Req: <code>tcivilization</code></span><span>Layer: <code>demography</code></span><span>84 IDs · 30 Techs</span></div>
+          </li>
+          <li class="tc-mod-card" data-mod-group="society">
+            <div class="tc-mod-top"><code>tcexchange</code><span class="tc-mod-tag">Society, Economy &amp; Law</span></div>
+            <h3>Exchange · <span lang="zh-CN">市集</span></h3>
+            <p>Arbitrage-free regional supply and demand, physical caravan and maritime orders, evolving money (barter → coinage → central banking → wire), and cross-civ <code>VU</code> clearing.</p>
+            <div class="tc-mod-meta"><span>Req: <code>tcivilization</code></span><span>Layer: <code>market</code></span><span>75 IDs · 19 Techs</span></div>
+          </li>
+          <li class="tc-mod-card" data-mod-group="society">
+            <div class="tc-mod-top"><code>tccommons</code><span class="tc-mod-tag">Society, Economy &amp; Law</span></div>
+            <h3>Commons · <span lang="zh-CN">契约</span></h3>
+            <p>Land deeds, role-based permissions, inscribed legal codes, taxation, labor and emission statutes, civic engineering charters, and governance from councils to constitutions.</p>
+            <div class="tc-mod-meta"><span>Req: <code>tcivilization</code></span><span>Layer: <code>claim</code></span><span>58 IDs · 18 Techs</span></div>
+          </li>
+          <li class="tc-mod-card" data-mod-group="society">
+            <div class="tc-mod-top"><code>tcnations</code><span class="tc-mod-tag">Society, Economy &amp; Law</span></div>
+            <h3>Nations · <span lang="zh-CN">列国</span></h3>
+            <p>Independent AI civilizations simulated at <code>L2/L3</code> scale that expand territory, advance technology, trade currencies, remember broken treaties, and contest borders.</p>
+            <div class="tc-mod-meta"><span>Req: <code>civ + tech</code></span><span>Layer: <code>influence</code></span><span>51 IDs · 8 Techs</span></div>
+          </li>
+          <li class="tc-mod-card" data-mod-group="society">
+            <div class="tc-mod-top"><code>tcfrontiers</code><span class="tc-mod-tag">Society, Economy &amp; Law</span></div>
+            <h3>Frontiers · <span lang="zh-CN">远征</span></h3>
+            <p>Regional danger modeling, banditry, border outposts, expedition supply lines, post-Bronze weaponry, masonry fortifications, and siege/industrial warfare.</p>
+            <div class="tc-mod-meta"><span>Req: <code>tcivilization</code></span><span>Layer: <code>danger</code></span><span>188 IDs · 20 Techs</span></div>
+          </li>
+          <li class="tc-mod-card" data-mod-group="lore-space">
+            <div class="tc-mod-top"><code>tcatlas</code><span class="tc-mod-tag">Cartography, Lore &amp; Space</span></div>
+            <h3>Atlas · <span lang="zh-CN">舆图</span></h3>
+            <p>Tech-gated cartography evolving from fading memory maps to surveyed minimaps, nautical graticules, contour/geology/railway layers, radar, GIS, GPS, and the HUD editor.</p>
+            <div class="tc-mod-meta"><span>Req: <code>tcivilization</code></span><span>Layer: <code>survey</code></span><span>122 IDs · 14 Techs</span></div>
+          </li>
+          <li class="tc-mod-card" data-mod-group="lore-space">
+            <div class="tc-mod-top"><code>tcdiscovery</code><span class="tc-mod-tag">Cartography, Lore &amp; Space</span></div>
+            <h3>Discovery · <span lang="zh-CN">求知</span></h3>
+            <p>In-world <code>V</code> observation mode, field journals, controlled experiments, stratigraphy archaeology, libraries, academies, and knowledge-gated material tooltips.</p>
+            <div class="tc-mod-meta"><span>Req: <code>civ + tech</code></span><span>Layer: <code>field_record</code></span><span>112 IDs · 26 Techs</span></div>
+          </li>
+          <li class="tc-mod-card" data-mod-group="lore-space">
+            <div class="tc-mod-top"><code>tcechoes</code><span class="tc-mod-tag">Cartography, Lore &amp; Space</span></div>
+            <h3>Echoes · <span lang="zh-CN">遗响</span></h3>
+            <p>Deterministic <code>5,000</code>-year pre-world history simulation, procedural fallen-empire ruins, decipherable epigraphy, oral legends, and the living Civilization Chronicle.</p>
+            <div class="tc-mod-meta"><span>Req: <code>tcivilization</code></span><span>Layer: <code>history</code></span><span>84 IDs · 7 Techs</span></div>
+          </li>
+          <li class="tc-mod-card" data-mod-group="lore-space">
+            <div class="tc-mod-top"><code>tcbeyond</code><span class="tc-mod-tag">Cartography, Lore &amp; Space</span></div>
+            <h3>Beyond · <span lang="zh-CN">异界</span></h3>
+            <p>Optional anomalous side-branch confining vanilla monsters to anomaly zones and ruins while reimagining the End as a threshold to dimensions such as <code>ashen_reach</code>.</p>
+            <div class="tc-mod-meta"><span>Req: <code>tcivilization</code></span><span>Layer: <code>anomaly</code></span><span>105 IDs · 8 Techs</span></div>
+          </li>
+          <li class="tc-mod-card" data-mod-group="lore-space">
+            <div class="tc-mod-top"><code>tcorbit</code><span class="tc-mod-tag tc-mod-tag--roadmap">Roadmap P6–P7</span></div>
+            <h3>Orbit · <span lang="zh-CN">寰宇</span></h3>
+            <p>Multi-stage rocketry, orbital stations, satellite remote sensing, lunar regolith &amp; Helium-3 mining, and self-sustaining Mars colonization scheduled in Stages P6–P7.</p>
+            <div class="tc-mod-meta"><span>Req: <code>civ + tech + industry</code></span><span>Layer: <code>remote_sensing</code></span><span>188 IDs · 24 Techs</span></div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="sakura-gallery-section tc-deferred" id="tc-gallery" aria-labelledby="tc-gallery-heading">
+        <div class="sakura-section-head">
+          <div>
+            <span class="project-card-kicker">MINECRAFT 26.3 · SODIUM + IRIS + 128X LABPBR CAPTURES</span>
+            <h2 id="tc-gallery-heading">Planetary strata, atlas, and <span>steam grids.</span></h2>
+          </div>
+          <p>Captured directly from the <code>v0.7.0</code> NeoForge 26.3 runtime under Complementary Reimagined and 128x LabPBR 1.3. Select any frame to inspect full-resolution detail.</p>
+        </div>
+        <div class="sakura-gallery">
+          <figure class="sakura-shot">
+            <button
+              type="button"
+              class="sakura-shot-trigger"
+              data-lightbox-src="assets/projects/tc/shot-wildlands-planet.webp"
+              data-lightbox-title="Earthlike Planet &amp; Geological Strata"
+              data-lightbox-caption="Mid-latitude mountain-to-river-valley vista in a 163,840×81,920 wrap-around world, exposing host-rock malachite, chalcopyrite, hematite, and gossan outcrops under Complementary Reimagined and 128x LabPBR."
+            >
+              <img src="assets/projects/tc/shot-wildlands-planet.webp" alt="In-engine Minecraft 26.3 mountain river valley with geological ore outcrops and Complementary shader reflections" width="1600" height="900" loading="lazy">
+            </button>
+            <figcaption><strong>Wildlands &amp; Geology</strong> (<code>tcwildlands</code> + <code>tcecology</code>) · Tectonic mountain relief, watershed valleys, and host-rock mineral outcrops.</figcaption>
+          </figure>
+          <figure class="sakura-shot">
+            <button
+              type="button"
+              class="sakura-shot-trigger"
+              data-lightbox-src="assets/projects/tc/shot-atlas-cartography.webp"
+              data-lightbox-title="Atlas World Map &amp; Thematic Layers"
+              data-lightbox-caption="Fullscreen WorldMapScreen (M) at continental/watershed zoom displaying coastlines, ocean basins, lat/lon graticules, Okabe-Ito colorblind-safe legend, named civilization waypoints, and geodesic bearing/distance ruler."
+            >
+              <img src="assets/projects/tc/shot-atlas-cartography.webp" alt="In-engine Atlas fullscreen world map showing continents, lat-lon grid, thematic layer sidebar, and waypoints" width="1600" height="900" loading="lazy">
+            </button>
+            <figcaption><strong>Tech-Gated Cartography</strong> (<code>tcatlas</code>) · Fullscreen <code>M</code> World Map with graticules, Okabe-Ito palette, waypoints, and geodesic ruler.</figcaption>
+          </figure>
+          <figure class="sakura-shot">
+            <button
+              type="button"
+              class="sakura-shot-trigger"
+              data-lightbox-src="assets/projects/tc/shot-settlement-tech.webp"
+              data-lightbox-title="Autonomous Settlement &amp; Embodied Citizens"
+              data-lightbox-caption="Stone-paved town plaza with half-timbered cottages, granary, public fountain, planning tables, and L0 embodied tcivilization:person residents working active professions alongside the adaptive HUD and surveyed minimap."
+            >
+              <img src="assets/projects/tc/shot-settlement-tech.webp" alt="In-engine settlement plaza populated by embodied NPC citizens with minimap and adaptive civilization HUD" width="1600" height="900" loading="lazy">
+            </button>
+            <figcaption><strong>Embodied Settlement</strong> (<code>tcsettlements</code> + <code>tcivilization</code>) · Autonomous <code>L0</code> citizens, voxel room recognition, and <code>≤6%</code> adaptive HUD.</figcaption>
+          </figure>
+          <figure class="sakura-shot">
+            <button
+              type="button"
+              class="sakura-shot-trigger"
+              data-lightbox-src="assets/projects/tc/shot-industrial-network.webp"
+              data-lightbox-title="Steam Industry, Trunk Railways &amp; Regional Grids"
+              data-lightbox-caption="P5 v0.7 industrial district pairing Lancashire and water-tube boilers, Watt engine SU shafting, Bessemer steel blast furnace, HV substation/transmission tower, and an embodied double-track steam locomotive freight consist."
+            >
+              <img src="assets/projects/tc/shot-industrial-network.webp" alt="In-engine v0.7 industrial district with steam locomotive consist, steel railways, boilers, chimneys, and HV transmission tower" width="1600" height="900" loading="lazy">
+            </button>
+            <figcaption><strong>Steam &amp; Current</strong> (<code>tcindustry</code> + <code>tcnetworks</code>, P5 <code>v0.7</code>) · Boilers, Bessemer steel, double-track steam rail, and regional HV power.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="tc-section tc-deferred" id="tc-baseline" aria-labelledby="tc-baseline-heading">
+        <div class="sakura-section-head">
+          <div>
+            <span class="project-card-kicker">UI SHELL, CONTROLS &amp; MILESTONE ROADMAP</span>
+            <h2 id="tc-baseline-heading">One management shell.<br><span>Zero keybind collisions.</span></h2>
+          </div>
+          <p>All 18 modules register under <code>key.categories.tc</code> (<span lang="zh-CN">文明与科技</span>) with zero Vanilla 26.3 or Iris shader conflicts, five Okabe-Ito colorblind modes (including monochrome + shape channels), and forward-migrating binary save files.</p>
+        </div>
+
+        <div tabindex="0" role="region" aria-labelledby="tc-keybinds-caption" class="tc-table-wrap">
+          <table class="tc-table">
+            <caption id="tc-keybinds-caption">Default keyboard controls across the unified Civilization &amp; Technology shell</caption>
+            <thead>
+              <tr>
+                <th scope="col">Shortcut</th>
+                <th scope="col">Owner Module</th>
+                <th scope="col">Context &amp; Unlock Rule</th>
+                <th scope="col">Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><code>J</code></th>
+                <td><code>tcivilization</code></td>
+                <td>Always available (<code>tcskills</code> fallback)</td>
+                <td>Open unified <strong>Civilization Panel</strong> to the last active management tab.</td>
+              </tr>
+              <tr>
+                <th scope="row"><code>U</code></th>
+                <td><code>tctechnology</code></td>
+                <td>Always available in-game</td>
+                <td>Open widescreen <strong>Technology Tree</strong> (<code>E0–E10</code> columns × 11 thematic lanes).</td>
+              </tr>
+              <tr>
+                <th scope="row"><code>Z</code> (hold)</th>
+                <td><code>tcivilization</code></td>
+                <td>Hold or toggle; <code>1–8</code> direct select</td>
+                <td>Open 8-slot context <strong>Command Wheel</strong> for NPCs, machines, vehicles, and waypoints.</td>
+              </tr>
+              <tr>
+                <th scope="row"><code>M</code></th>
+                <td><code>tcatlas</code></td>
+                <td>E0 Memory Map → E10 Planetary GIS</td>
+                <td>Open non-pausing fullscreen <strong>World Map</strong> with unlocked thematic overlays.</td>
+              </tr>
+              <tr>
+                <th scope="row"><code>N</code></th>
+                <td><code>tcatlas</code></td>
+                <td>Unlocks at <code>E3</code> Road Surveying</td>
+                <td>Cycle <strong>Minimap</strong> mode: Off → North-Up → Rotating (<code>r=64</code> in E3, <code>r=128</code> in E4+).</td>
+              </tr>
+              <tr>
+                <th scope="row"><code>B</code> / <code>Shift+B</code></th>
+                <td><code>tcatlas</code></td>
+                <td>Unlocks at <code>E1</code> (8 → unlimited slots)</td>
+                <td>Place named <strong>Waypoint</strong> at crosshair or quick-add at player feet.</td>
+              </tr>
+              <tr>
+                <th scope="row"><code>H</code> / <code>Ctrl+H</code></th>
+                <td><code>tcatlas</code></td>
+                <td>Non-pausing HUD controls</td>
+                <td>Cycle <strong>HUD Density</strong> (<code>Minimal</code> / <code>Standard ≤6%</code> / <code>Expanded</code>) or open <strong>HUD Layout Editor</strong>.</td>
+              </tr>
+              <tr>
+                <th scope="row"><code>V</code> / <code>Y</code></th>
+                <td><code>tcdiscovery</code></td>
+                <td>Non-pausing inspect / codex</td>
+                <td>Toggle in-world <strong>Observation Mode</strong> (<code>V</code>) or open two-page <strong>Field Journal &amp; Legends</strong> (<code>Y</code>).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="section-body sakura-specs">
+          <div>
+            <span class="project-card-kicker">OPEN-SOURCE ROADMAP · STAGES P0 TO P8</span>
+            <h3>Stage P5 complete.<br><span>Orbital horizon next.</span></h3>
+            <p>Every stage ships behind automated JUnit 5, NeoForge GameTest, headless <code>/tcdebug simulate 200d</code> stability gates, and strict <code>0</code>-error registry validation across all <code>2,827</code> IDs.</p>
+            <ol class="tc-roadmap-list" role="list">
+              <li class="tc-roadmap-item tc-roadmap-item--done"><strong>P0–P1 · Core &amp; Living Planet (v0.1–v0.3)</strong> — 18-mod contracts, 4-tier LOD, tectonic/climate/5,000-yr history precompute (<code>≤ 100s</code>), forward-migrating saves.</li>
+              <li class="tc-roadmap-item tc-roadmap-item--done"><strong>P2–P4 · Stone to Age of Sail (v0.4–v0.6)</strong> — Eras <code>E0–E5</code> (<code>201</code> techs): knapping, agriculture, bronze/iron metallurgy, coinage, waterwheels, academies, ocean galleons.</li>
+              <li class="tc-roadmap-item tc-roadmap-item--current"><strong>P5 · Steam &amp; Current (v0.7.0 · Current Release)</strong> — Eras <code>E6–E7</code> (<code>71</code> techs · <strong>272 total live</strong>): boilers, Bessemer steel, signaled railways, regional <code>LV/MV/HV</code> grids, telegraphy.</li>
+              <li class="tc-roadmap-item"><strong>P6 · Aviation, Atomic &amp; Information (v0.8 · Next)</strong> — Eras <code>E8–E9</code> (<code>63</code> defined techs): aircraft, radar, nuclear fission, semiconductors, GIS, orbital launch vehicles.</li>
+              <li class="tc-roadmap-item"><strong>P7–P8 · Orbit, Mars &amp; 1.0 Polish (v0.9–v1.0)</strong> — Era <code>E10</code> (<code>35</code> defined techs · <strong>370 total DAG</strong>): orbital stations, Moon/Mars colonies, optional <code>256x/512x</code> PBR packs, full campaign balance.</li>
+            </ol>
+            <div class="project-hero-actions">
+              <a class="connect" href="https://github.com/NeonX-Studio/minecraft-technology-and-civilization" target="_blank" rel="noopener noreferrer">Explore source on GitHub <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="projects.html">Back to projects <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <dl class="feature-list sakura-spec-list">
+            <div>
+              <dt>Platform &amp; Java</dt>
+              <dd>Minecraft Java Edition <code>26.3</code> · NeoForge <code>26.3.0.101</code> · Java <code>25</code> toolchain · Gradle <code>8.14.3</code> 18-subproject monorepo · <code>MIT</code> License.</dd>
+            </div>
+            <div>
+              <dt>Graphics &amp; PBR</dt>
+              <dd>Sodium <code>0.9.x</code> + Iris <code>1.11.7</code> · Target shader: Complementary Reimagined · LabPBR <code>1.3</code> (<code>64x</code> built-in JAR + <code>128x</code> default pack <code>≤ 1.5 GB</code> VRAM).</dd>
+            </div>
+            <div>
+              <dt>Frame &amp; Tick Budgets</dt>
+              <dd>Server mod sum <code>≤ 10.25 ms/tick</code> (<code>≤ 35 ms</code> total MSPT in E6 3-city / 200-NPC benchmark) · HUD + minimap <code>≤ 0.6 ms/frame</code> · World Map <code>≤ 4 ms/frame</code> · Sync <code>≤ 6 KiB/s</code>.</dd>
+            </div>
+            <div>
+              <dt>Localization &amp; Access</dt>
+              <dd>Bilingual <code>en_us</code> &amp; <code>zh_cn</code> · 5 colorblind palettes (<code>deuteranopia</code>, <code>protanopia</code>, <code>tritanopia</code>, <code>monochrome</code> + shape channels), <code>high_contrast</code>, <code>reduced_motion</code>, Narrator.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="sakura-lightbox" id="tc-lightbox" data-lightbox-dialog closedby="any" aria-labelledby="tc-lightbox-title">
+      <div class="sakura-lightbox-head">
+        <h2 id="tc-lightbox-title" data-lightbox-heading>In-engine capture</h2>
+        <form method="dialog">
+          <button type="submit" class="sakura-lightbox-close" autofocus>Close</button>
+        </form>
+      </div>
+      <figure class="sakura-lightbox-figure">
+        <img id="tc-lightbox-img" data-lightbox-image src="assets/projects/tc/shot-wildlands-planet.webp" alt="" width="1600" height="900" loading="lazy" fetchpriority="low">
+        <figcaption id="tc-lightbox-caption" data-lightbox-caption></figcaption>
+      </figure>
+    </dialog>
+
+    <footer class="footer wrap">
+      <span class="footer-title">NEON<span>X</span> / STUDIO</span>
+      <span>GAME × AI</span>
+      <span>© NeonX Studio · <a href="contact.html">Contact</a></span>
+    </footer>
+  </div>
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/tc.js" defer></script>
+</body>
+</html>
