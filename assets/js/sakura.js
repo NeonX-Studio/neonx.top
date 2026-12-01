@@ -32,10 +32,10 @@
     });
   }
 
-  const dialog = document.getElementById('sakura-lightbox');
-  const dialogTitle = document.getElementById('sakura-lightbox-title');
-  const dialogImg = document.getElementById('sakura-lightbox-img');
-  const dialogCaption = document.getElementById('sakura-lightbox-caption');
+  const dialog = document.querySelector('[data-lightbox-dialog]') || document.getElementById('sakura-lightbox');
+  const dialogTitle = (dialog && dialog.querySelector('[data-lightbox-heading]')) || document.getElementById('sakura-lightbox-title');
+  const dialogImg = (dialog && dialog.querySelector('[data-lightbox-image]')) || document.getElementById('sakura-lightbox-img');
+  const dialogCaption = (dialog && dialog.querySelector('[data-lightbox-caption]')) || document.getElementById('sakura-lightbox-caption');
   const triggers = document.querySelectorAll('[data-lightbox-src]');
 
   if (!dialog || !dialogTitle || !dialogImg || !dialogCaption || !triggers.length) return;

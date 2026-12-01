@@ -134,10 +134,13 @@ main { flex: 1; }
 @media (max-width: 360px) { .status { width: 100%; } .hero { min-height: 900px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }
 
-/* Sakura showcase & 4-column project facts */
+/* Showcase pages (Sakura & Light) & 4-column project facts */
 .sakura-glyph, .home-projects-heading h2 .sakura-glyph { color: #ff7eb6; font-style: normal; }
 .sakura-tagline { margin: 18px 0 0; color: var(--ink); font-size: clamp(17px, 1.8vw, 22px); font-weight: 600; letter-spacing: -.01em; }
 .sakura-tagline span { margin-left: 8px; color: #ff7eb6; font-weight: 500; font-size: .88em; }
+.light-glyph, .home-projects-heading h2 .light-glyph { color: #f5b95f; font-style: normal; }
+.light-tagline { margin: 18px 0 0; color: var(--ink); font-size: clamp(17px, 1.8vw, 22px); font-weight: 600; letter-spacing: -.01em; }
+.light-tagline span { margin-left: 8px; color: #f5b95f; font-weight: 500; font-size: .88em; }
 .project-hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin-top: 34px; }
 .project-hero-actions .text-link { margin-top: 0; }
 .sakura-stage-frame { position: relative; overflow: hidden; }

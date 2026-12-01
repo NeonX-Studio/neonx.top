@@ -6,7 +6,7 @@ NeonX Studio is an independent creative studio at the intersection of games and 
 - About: https://neonx.top/about.html
 - Projects: https://neonx.top/projects.html
 - Sakura · 樱: https://neonx.top/sakura.html
-- Light: https://neonx.top/light.html
+- Light · 光: https://neonx.top/light.html
 - Journal: https://neonx.top/journal.html
 - Contact: https://neonx.top/contact.html
 - Public email: neon_x_studio@163.com
@@ -17,10 +17,11 @@ NeonX Studio is an independent creative studio at the intersection of games and 
 - **Sakura · 樱** (v4.0.0 Official Release) is a free, open-source Windows x64 dual-zone hybrid rhythm game ("Left hand rhythm, right hand melody"): left-hand A/S/D/F + Space lanes carry percussion while right-hand 2D mouse clicks, sliders, and cross-zone Synergy notes trace the melody.
 - Engineered in C++20 and SDL3 with a TypeScript/Hono real-time WebSocket online stack, 48kHz stereo physical-modeling percussion synthesis (sfx-v6), WSOLA pitch-locked time-stretching, Atelier 4.0 chart workshop (6-level MIP WaveformCache and 6-rule Playability Doctor), Replay Theater & Performance Analytics v2, and 21 original Suno OGG tracks across 61 authored charts (Lv.2.5 to Master 15.0).
 - Repository and releases: https://github.com/NeonX-Studio/Sakura
-- **Light** is an AI-native systemic narrative RPG prototype set in Light City, a three-layer underground civilization built after a surface catastrophe.
-- The project uses a bounded AI reasoning layer for context-aware dialogue, tasks, and event proposals while gameplay rules, permissions, world state, and persistence remain authoritative.
-- Publicly stated technology direction: Unreal Engine 5.8.3 and C++.
-- The Light source repository, production assets, internal data, prompts, and development tools remain private.
+- **Light · 光** (v0.3-alpha · Neil Agricultural Slice) is an AI-native systemic narrative RPG ("Systems before plot. Consequences before justice.") set in year 2475 inside Light City, a three-tier subterranean civilization sealed beneath artificial lamp arrays.
+- Players step into the Neil Agricultural District as maintenance technician Extro Martinez across eight interconnected subzones governed by 8-hour Causal Shifts, 5-tier access clearance (Level_0–4), and zero-sum resource conservation.
+- Bounded AI architecture: a server-authoritative Light AI Gateway (pairing the JEV bounded candidate selector with frontier LLM orchestration) proposes dialogue, tasks, and events without mutating state directly; secrecy-filtered RAG intersected with 4-channel NPC perception forms credibility-tagged BeliefSets alongside 6-axis emotion contagion, and every proposal is verified by a mandatory 4-state ULightNarrativeArbitrator (Accept, Repair, Retry, RejectOrPause) before committing to the C++ WorldCommand ledger.
+- Engineered for Windows PC (x64) in Unreal Engine 5.9 and C++ (MegaLights, Substrate PBR, AVBOIT, hybrid PCG 5.9, MetaHuman/Mutable, on-device NNE LiteRT / Learning Agents, and a Reference-First 1:1 hard-surface pipeline).
+- Public showcase and architecture documentation: https://github.com/NeonX-Studio/Light-Showcase (including https://github.com/NeonX-Studio/Light-Showcase/blob/main/docs/ARCHITECTURE.md). The core Light development repository (NeonX-Studio/Light), game source code, authored datasets, internal prompts, and production assets remain private.
 - **Minecraft Technology & Civilization** is a family of independent NeoForge mods for Minecraft.
 - Repository: https://github.com/NeonX-Studio/minecraft-technology-and-civilization
 
